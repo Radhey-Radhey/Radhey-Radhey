@@ -2,7 +2,7 @@
 <!--      PROFILE HEADER     -->
 <!-- ======================= -->
 
-![banner](https://github.com/Radhey-Radhey/Radhey-Radhey/blob/main/for_github.png)
+![banner](banner.png)
 
 <h1 align="center">Aditya Pratap Singh</h1>
 
